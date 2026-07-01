@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "MMS Travel | Plan Your Perfect Zimbabwe Adventure",
-  description: "Plan a personalized Zimbabwe trip in under 3 minutes. Build custom safari, family and honeymoon itineraries across Victoria Falls, Hwange and Lake Kariba with live pricing and exact quotes.",
-  keywords: ["Zimbabwe travel planner", "Victoria Falls safari", "Hwange National Park tours", "Lake Kariba holidays", "personalized Zimbabwe itinerary", "Zimbabwe adventure trips"],
+  title: "MMS | Cinematic Experiences Crafted in Victoria Falls",
+  description: "Premium destination weddings, luxury elopements, and corporate event production in Victoria Falls. We craft unforgettable cinematic memories.",
+  keywords: ["Victoria Falls weddings", "corporate event production Africa", "luxury elopements Zimbabwe", "MMS cinematic experiences", "travel events Victoria Falls"],
 };
 
 export default function RootLayout({
