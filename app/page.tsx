@@ -22,7 +22,12 @@ import {
   ArrowRight,
   Star,
   ChevronLeft,
-  ChevronRight
+  ChevronRight,
+  Camera,
+  Calendar,
+  Megaphone,
+  Palette,
+  PenTool
 } from "lucide-react";
 
 export default function Home() {
@@ -157,6 +162,44 @@ export default function Home() {
     }
   ];
 
+  // Our Services configuration
+  const services = [
+    {
+      title: "Visual Storytelling",
+      image: "/wedding_card.png",
+      alt: "Visual storytelling through photography and videography",
+      desc: "At MMS, we believe that every image and every frame carries the power to tell a story. Through photography and videography, we transform fleeting moments into timeless narratives. Weddings become emotional journeys, corporate events turn into polished brand statements, and lifestyle shoots capture authentic personality.",
+      items: [
+        { label: "Photography", icon: Camera },
+        { label: "Videography", icon: Video }
+      ],
+      cta: "Get Started"
+    },
+    {
+      title: "Event Experiences",
+      image: "/conference_card.png",
+      alt: "Event experiences, planning and coordination",
+      desc: "An event is more than a gathering; it is an experience that reflects identity, culture, and purpose. At MMS, we design and coordinate events that are seamless, memorable, and tailored to client needs. From destination weddings in Victoria Falls to corporate conferences and creative showcases, our planning team ensures every detail is handled with care.",
+      items: [
+        { label: "Corporate Experiences", icon: Users },
+        { label: "Event Planning", icon: Calendar }
+      ],
+      cta: "Start Planning"
+    },
+    {
+      title: "Digital Presence",
+      image: "/DSC_7504.jpg",
+      alt: "Digital presence, social media and branding",
+      desc: "In today's world, a story must live beyond the physical event. MMS extends your narrative into the digital space through social media campaigns, content strategy, and branding support. Whether it's a wedding highlight reel shared online, a corporate campaign built for brand consistency, or influencer content crafted for authenticity, our digital solutions ensure visibility and growth.",
+      items: [
+        { label: "Social Media Marketing", icon: Megaphone },
+        { label: "Branding", icon: Palette },
+        { label: "Content Strategy", icon: PenTool }
+      ],
+      cta: "Get Started"
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-[#050507] text-[#f4ebd0] overflow-x-hidden font-sans selection:bg-[#b48a3d] selection:text-[#050507]">
 
@@ -180,7 +223,7 @@ export default function Home() {
 
             {/* Nav Links */}
             <div className="hidden md:flex items-center space-x-8">
-              {["Home", "Experiences", "Gallery", "About", "Clients", "Contact"].map((item) => (
+              {["Home", "Services", "Experiences", "Gallery", "About", "Clients", "Contact"].map((item) => (
                 <a
                   key={item}
                   href={`#${item.toLowerCase()}`}
@@ -341,6 +384,70 @@ export default function Home() {
 
           {/* Logo Row */}
 
+        </div>
+      </section>
+
+      {/* 2b) OUR SERVICES SECTION */}
+      <section id="services" className="relative py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 gsap-section-bg">
+        <div className="text-center mb-16 gsap-fade-up">
+          <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">What We Offer</span>
+          <h2 className="text-3xl md:text-5xl font-light text-white font-serif mb-4">Our Services</h2>
+          <p className="text-sm md:text-base text-[#f4ebd0]/70 font-light max-w-xl mx-auto">
+            End-to-end multimedia crafted with creativity and precision.
+          </p>
+        </div>
+
+        <div className="space-y-16 md:space-y-24">
+          {services.map((service, idx) => (
+            <div
+              key={service.title}
+              className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center"
+            >
+              {/* Image side */}
+              <div
+                className={`relative rounded-3xl overflow-hidden glass-panel border border-[#c5a880]/15 aspect-[4/3] group ${idx % 2 === 1 ? "lg:order-2" : "lg:order-1"}`}
+              >
+                <Image
+                  src={service.image}
+                  alt={service.alt}
+                  fill
+                  className="object-cover gsap-reveal-image transition-transform duration-7000 ease-out group-hover:scale-105"
+                  style={{ opacity: 0.5 }}
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#050507] via-[#050507]/40 to-transparent z-10" />
+              </div>
+
+              {/* Text side */}
+              <div className={`space-y-6 gsap-fade-up ${idx % 2 === 1 ? "lg:order-1" : "lg:order-2"}`}>
+                <h3 className="text-2xl md:text-3xl font-light text-white font-serif">{service.title}</h3>
+                <p className="text-sm text-[#f4ebd0]/70 leading-relaxed font-light max-w-xl">
+                  {service.desc}
+                </p>
+
+                {/* Sub-service cards */}
+                <div className="flex flex-wrap gap-4 pt-2">
+                  {service.items.map((item) => (
+                    <div
+                      key={item.label}
+                      className="glass-panel flex flex-col items-center justify-center gap-3 w-32 h-28 rounded-2xl border border-[#c5a880]/20 hover:border-[#c5a880]/50 transition-all duration-300 text-center px-3"
+                    >
+                      <span className="text-xs text-white font-medium leading-tight">{item.label}</span>
+                      <item.icon className="w-5 h-5 text-[#c5a880]" />
+                    </div>
+                  ))}
+                </div>
+
+                <div className="pt-4">
+                  <a
+                    href="#contact"
+                    className="inline-flex items-center justify-center px-6 py-2.5 text-xs uppercase tracking-widest bg-gradient-to-r from-[#b48a3d] to-[#c5a880] text-[#050507] font-semibold rounded-full hover:brightness-110 hover:shadow-lg hover:shadow-[#b48a3d]/20 transition-all duration-300"
+                  >
+                    {service.cta}
+                  </a>
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
