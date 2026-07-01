@@ -141,19 +141,19 @@ export default function Home() {
   const slides = [
     {
       image: "/hero_wedding.png",
-      tag: "Weddings & Elopements",
-      title: "Emotional. Intimate. Unforgettable.",
-      desc: "Breathtaking destination wedding films and customized coordination packages set inside the natural majesty of Victoria Falls.",
-      btnText: "Plan Our Wedding",
-      link: "#weddings-experience"
+      tag: "Personalized Travel Planning",
+      title: "Plan Your Perfect Zimbabwe Adventure in Under 3 Minutes",
+      desc: "Answer a few quick questions and our travel planner instantly builds a personalized Zimbabwe itinerary matched to your style, budget and travel dates.",
+      btnText: "Build My Trip",
+      link: "#planner-experience"
     },
     {
       image: "/hero_conference.png",
-      tag: "Corporate & Event Productions",
-      title: "Professional. Impactful. Purpose-driven.",
-      desc: "Full-scale AV setup, multi-cam broadcast, and premium event filming for global conferences and keynotes.",
-      btnText: "Plan Event Productions",
-      link: "#corporate-experience"
+      tag: "Safari, Adventure & Luxury",
+      title: "Your Journey, Designed Entirely Around You",
+      desc: "From Victoria Falls to Hwange and Lake Kariba, explore curated destinations with live pricing and handpicked stays for solo travelers, couples, families and groups.",
+      btnText: "Get Exact Quote",
+      link: "#calculator-experience"
     }
   ];
 
@@ -310,26 +310,26 @@ export default function Home() {
             {/* Item 1 */}
             <div className="flex flex-col items-center justify-center p-3 md:p-0">
               <Globe className="w-5 h-5 text-[#c5a880] mb-3 animate-pulse" />
-              <p className="text-[9px] tracking-[0.15em] text-[#c5a880] uppercase font-semibold mb-1">Execution</p>
-              <p className="text-xs text-white font-medium">in 12+ Countries</p>
+              <p className="text-[9px] tracking-[0.15em] text-[#c5a880] uppercase font-semibold mb-1">Travelers From</p>
+              <p className="text-xs text-white font-medium">12+ Countries</p>
             </div>
             {/* Item 2 */}
             <div className="flex flex-col items-center justify-center p-3 pt-6 md:p-0">
               <MessageSquare className="w-5 h-5 text-[#c5a880] mb-3" />
-              <p className="text-[9px] tracking-[0.15em] text-[#c5a880] uppercase font-semibold mb-1">24hr</p>
-              <p className="text-xs text-white font-medium">Avg. Response Time</p>
+              <p className="text-[9px] tracking-[0.15em] text-[#c5a880] uppercase font-semibold mb-1">3-Minute</p>
+              <p className="text-xs text-white font-medium">Trip Planner</p>
             </div>
             {/* Item 3 */}
             <div className="flex flex-col items-center justify-center p-3 pt-6 md:p-0">
               <Shield className="w-5 h-5 text-[#c5a880] mb-3" />
-              <p className="text-[9px] tracking-[0.15em] text-[#c5a880] uppercase font-semibold mb-1">Licensed, Insured</p>
-              <p className="text-xs text-white font-medium">& Drone Certified</p>
+              <p className="text-[9px] tracking-[0.15em] text-[#c5a880] uppercase font-semibold mb-1">Licensed & Insured</p>
+              <p className="text-xs text-white font-medium">Travel Operator</p>
             </div>
             {/* Item 4 */}
             <div className="flex flex-col items-center justify-center p-3 pt-6 md:p-0">
               <Users className="w-5 h-5 text-[#c5a880] mb-3" />
-              <p className="text-[9px] tracking-[0.15em] text-[#c5a880] uppercase font-semibold mb-1">Trusted by Tourism</p>
-              <p className="text-xs text-white font-medium">& Corporate Brands</p>
+              <p className="text-[9px] tracking-[0.15em] text-[#c5a880] uppercase font-semibold mb-1">Trusted by Local</p>
+              <p className="text-xs text-white font-medium">Tourism Partners</p>
             </div>
             {/* Item 5 */}
             <div className="flex flex-col items-center justify-center p-3 pt-6 md:p-0">
@@ -347,10 +347,10 @@ export default function Home() {
       {/* 3) CHOOSE YOUR EXPERIENCE SECTION */}
       <section id="experiences" className="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="text-center mb-16">
-          <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">Your Journey Begins Here</span>
+          <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">Start Planning Your Trip</span>
           <h2 className="text-3xl md:text-5xl font-light text-white font-serif mb-4">Choose Your Experience</h2>
           <p className="text-sm md:text-base text-[#f4ebd0]/70 font-light max-w-xl mx-auto">
-            Two paths. One premier cinematic excellence.
+            Two ways to start planning. One unforgettable Zimbabwe journey.
           </p>
         </div>
 
@@ -361,12 +361,12 @@ export default function Home() {
           </div>
 
           {/* Left Experience Card - Weddings */}
-          <div id="weddings-experience" className="group relative rounded-3xl overflow-hidden glass-panel border border-[#c5a880]/15 flex flex-col h-full min-h-[460px] justify-between p-8 md:p-12 transition-all duration-500 hover:border-[#c5a880]/40">
+          <div id="planner-experience" className="group relative rounded-3xl overflow-hidden glass-panel border border-[#c5a880]/15 flex flex-col h-full min-h-[460px] justify-between p-8 md:p-12 transition-all duration-500 hover:border-[#c5a880]/40">
             {/* Background Image with Zoom & Dark Gradient */}
             <div className="absolute inset-0 z-0 overflow-hidden">
               <Image
                 src="/wedding_card.png"
-                alt="Weddings & Elopements"
+                alt="Build Your Trip"
                 fill
                 className="object-cover gsap-reveal-bg-img transition-transform duration-7000 ease-out group-hover:scale-105"
                 style={{ opacity: 0.1 }}
@@ -376,25 +376,25 @@ export default function Home() {
 
             {/* Top Text content */}
             <div className="relative z-20 space-y-4">
-              <span className="text-[10px] tracking-[0.3em] text-[#c5a880] uppercase font-bold block">WEDDINGS & ELOPEMENTS</span>
+              <span className="text-[10px] tracking-[0.3em] text-[#c5a880] uppercase font-bold block">BUILD YOUR TRIP</span>
 
               {/* Bullet Points list */}
               <ul className="space-y-3 pt-6 font-sans text-sm text-[#f4ebd0]/85 font-light">
                 <li className="flex items-center space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c5a880]" />
-                  <span>Destination Weddings</span>
+                  <span>Personalized Itineraries</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c5a880]" />
-                  <span>Elopements</span>
+                  <span>Safari & Adventure</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c5a880]" />
-                  <span>Emotional Wedding Films</span>
+                  <span>Curated Accommodation</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c5a880]" />
-                  <span>Planning Support</span>
+                  <span>Live Trip Pricing</span>
                 </li>
               </ul>
             </div>
@@ -405,19 +405,19 @@ export default function Home() {
                 href="#contact"
                 className="group/btn inline-flex items-center space-x-2 text-xs uppercase tracking-widest text-[#c5a880] group-hover:text-white transition-colors duration-300 font-semibold"
               >
-                <span>Explore Wedding Experiences</span>
+                <span>Build My Trip</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-1.5 transition-transform duration-300" />
               </a>
             </div>
           </div>
 
           {/* Right Experience Card - Corporate */}
-          <div id="corporate-experience" className="group relative rounded-3xl overflow-hidden glass-panel border border-[#c5a880]/15 flex flex-col h-full min-h-[460px] justify-between p-8 md:p-12 transition-all duration-500 hover:border-[#c5a880]/40">
+          <div id="calculator-experience" className="group relative rounded-3xl overflow-hidden glass-panel border border-[#c5a880]/15 flex flex-col h-full min-h-[460px] justify-between p-8 md:p-12 transition-all duration-500 hover:border-[#c5a880]/40">
             {/* Background Image with Zoom & Dark Gradient */}
             <div className="absolute inset-0 z-0 overflow-hidden">
               <Image
                 src="/conference_card.png"
-                alt="Corporate Events"
+                alt="Trip Cost Calculator"
                 fill
                 className="object-cover gsap-reveal-bg-img transition-transform duration-7000 ease-out group-hover:scale-105"
                 style={{ opacity: 0.1 }}
@@ -427,25 +427,25 @@ export default function Home() {
 
             {/* Top Text content */}
             <div className="relative z-10 space-y-4">
-              <span className="text-[10px] tracking-[0.3em] text-[#c5a880] uppercase font-bold block">CORPORATE & EVENTS</span>
+              <span className="text-[10px] tracking-[0.3em] text-[#c5a880] uppercase font-bold block">TRIP COST CALCULATOR</span>
 
               {/* Bullet Points list */}
               <ul className="space-y-3 pt-6 font-sans text-sm text-[#f4ebd0]/85 font-light">
                 <li className="flex items-center space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c5a880]" />
-                  <span>Conferences</span>
+                  <span>Instant Cost Estimate</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c5a880]" />
-                  <span>Live Streaming</span>
+                  <span>Accommodation Tiers</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c5a880]" />
-                  <span>Corporate Events</span>
+                  <span>Activities & Transport</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c5a880]" />
-                  <span>Brand Productions</span>
+                  <span>Exact Quote On Request</span>
                 </li>
               </ul>
             </div>
@@ -456,7 +456,7 @@ export default function Home() {
                 href="#contact"
                 className="group/btn inline-flex items-center space-x-2 text-xs uppercase tracking-widest text-[#c5a880] group-hover:text-white transition-colors duration-300 font-semibold"
               >
-                <span>Explore Event Solutions</span>
+                <span>Get Exact Quote</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-1.5 transition-transform duration-300" />
               </a>
             </div>
@@ -483,7 +483,7 @@ export default function Home() {
             <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">Seamless Remote Planning</span>
             <h2 className="text-3xl md:text-5xl font-light text-white font-serif mb-4">Planning from Abroad Made Easy</h2>
             <p className="text-sm md:text-base text-[#f4ebd0]/70 font-light max-w-xl mx-auto">
-              We handle the details, so you can focus on the experience.
+              We handle the logistics, so you can focus on the adventure.
             </p>
           </div>
 
@@ -493,22 +493,22 @@ export default function Home() {
               {
                 icon: Compass,
                 title: "Local Expertise",
-                desc: "We coordinate trusted local venues, planners and experiences."
+                desc: "We coordinate trusted local guides, lodges and experiences."
               },
               {
                 icon: Video,
                 title: "Remote Planning",
-                desc: "Virtual consultations and collaborative planning from anywhere."
+                desc: "Virtual consultations and itinerary building from anywhere."
               },
               {
                 icon: Award,
-                title: "Vendor Reliability",
-                desc: "Professional timelines, clear communication and dependable execution."
+                title: "Trusted Partners",
+                desc: "Vetted operators, clear timelines and dependable service."
               },
               {
                 icon: Sun,
-                title: "Travel-Friendly Delivery",
-                desc: "Post online, previews and digital delivery worldwide."
+                title: "Personalized Itinerary",
+                desc: "Your full travel plan delivered digitally, anywhere in the world."
               }
             ].map((item, idx) => (
               <div
@@ -529,8 +529,8 @@ export default function Home() {
       {/* 5) STORIES THAT BECAME MEMORIES SECTION */}
       <section id="gallery" className="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">Our Featured Work</span>
-          <h2 className="text-3xl md:text-5xl font-light text-white font-serif mb-4">Stories That Became Memories</h2>
+          <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">Real Traveler Journeys</span>
+          <h2 className="text-3xl md:text-5xl font-light text-white font-serif mb-4">Trips That Became Memories</h2>
         </div>
 
         {/* Stories Grid */}
@@ -541,21 +541,21 @@ export default function Home() {
             {/* Left Column: Text Info */}
             <div className="p-8 space-y-6 flex-1 flex flex-col justify-between md:max-w-[50%]">
               <div className="space-y-4">
-                <span className="text-[9px] tracking-[0.25em] text-[#c5a880] uppercase font-bold">WEDDING STORY</span>
-                <h3 className="text-2xl font-light text-white font-serif">Tafadzwa & Michael</h3>
+                <span className="text-[9px] tracking-[0.25em] text-[#c5a880] uppercase font-bold">FAMILY SAFARI</span>
+                <h3 className="text-2xl font-light text-white font-serif">The Moyo Family</h3>
                 <p className="text-xs text-[#f4ebd0]/70 leading-relaxed font-light">
-                  An intimate destination wedding overlooking Victoria Falls.
+                  A 7-day family safari across Victoria Falls and Hwange National Park.
                 </p>
 
                 {/* Draft and Result */}
                 <div className="space-y-3 pt-3 border-t border-[#c5a880]/10 font-sans">
                   <div>
-                    <h4 className="text-[10px] tracking-widest text-[#c5a880] uppercase font-semibold">The Draft:</h4>
-                    <p className="text-[11px] text-[#f4ebd0]/70 leading-relaxed">Capture the raw emotion and beauty of their story on a lifetime trip.</p>
+                    <h4 className="text-[10px] tracking-widest text-[#c5a880] uppercase font-semibold">The Brief:</h4>
+                    <p className="text-[11px] text-[#f4ebd0]/70 leading-relaxed">Plan an affordable, unforgettable Zimbabwe trip for a family of five.</p>
                   </div>
                   <div>
                     <h4 className="text-[10px] tracking-widest text-[#c5a880] uppercase font-semibold">The Result:</h4>
-                    <p className="text-[11px] text-[#f4ebd0]/70 leading-relaxed">A cinematic film that brought them back to every feeling.</p>
+                    <p className="text-[11px] text-[#f4ebd0]/70 leading-relaxed">We helped a family of 5 travel Zimbabwe for under $2,000.</p>
                   </div>
                 </div>
               </div>
@@ -565,7 +565,7 @@ export default function Home() {
             <div className="relative aspect-video md:aspect-auto md:w-1/2 min-h-[220px] group overflow-hidden bg-black/60 border-t md:border-t-0 md:border-l border-[#c5a880]/10 flex flex-col justify-end">
               <Image
                 src="/wedding_card.png"
-                alt="Tafadzwa & Michael Wedding Story"
+                alt="The Moyo Family Safari"
                 fill
                 className="object-cover gsap-reveal-image transition-transform duration-7000 ease-out group-hover:scale-105"
                 style={{ opacity: 0.15 }}
@@ -575,7 +575,7 @@ export default function Home() {
               {/* Play Button Overlay */}
               <div className="absolute inset-0 flex items-center justify-center z-20">
                 <button
-                  onClick={() => handlePlayVideo("Tafadzwa & Michael wedding film")}
+                  onClick={() => handlePlayVideo("The Moyo Family safari journey")}
                   className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/30 text-white flex items-center justify-center hover:scale-110 hover:bg-[#c5a880]/90 hover:text-[#050507] hover:border-transparent transition-all duration-300 shadow-2xl cursor-pointer"
                 >
                   <Play className="w-5 h-5 fill-current translate-x-0.5" />
@@ -585,9 +585,9 @@ export default function Home() {
               {/* Floating Quote Overlaid */}
               <div className="relative z-20 p-4 bg-[#c5a880]/90 text-[#050507] m-3 rounded-xl backdrop-blur-md">
                 <p className="text-[11px] italic leading-relaxed font-semibold">
-                  "They didn't just capture our wedding, they captured how it felt."
+                  "They planned every detail so we could just relax and enjoy the trip."
                 </p>
-                <p className="text-[8px] tracking-widest uppercase mt-1 font-bold">— Tafadzwa & Michael</p>
+                <p className="text-[8px] tracking-widest uppercase mt-1 font-bold">— The Moyo Family</p>
               </div>
             </div>
           </div>
@@ -597,21 +597,21 @@ export default function Home() {
             {/* Left Column: Text Info */}
             <div className="p-8 space-y-6 flex-1 flex flex-col justify-between md:max-w-[50%]">
               <div className="space-y-4">
-                <span className="text-[9px] tracking-[0.25em] text-[#c5a880] uppercase font-bold">CORPORATE EVENT</span>
-                <h3 className="text-2xl font-light text-white font-serif">Global Summit 2024</h3>
+                <span className="text-[9px] tracking-[0.25em] text-[#c5a880] uppercase font-bold">HONEYMOON ESCAPE</span>
+                <h3 className="text-2xl font-light text-white font-serif">Sarah & James</h3>
                 <p className="text-xs text-[#f4ebd0]/70 leading-relaxed font-light">
-                  A multi-day international conference with 500+ delegates.
+                  A romantic 10-day honeymoon through Zimbabwe's most iconic destinations.
                 </p>
 
                 {/* Draft and Result */}
                 <div className="space-y-3 pt-3 border-t border-[#c5a880]/10 font-sans">
                   <div>
-                    <h4 className="text-[10px] tracking-widest text-[#c5a880] uppercase font-semibold">The Draft:</h4>
-                    <p className="text-[11px] text-[#f4ebd0]/70 leading-relaxed">Deliver a seamless, live-streamed experience across multiple sessions.</p>
+                    <h4 className="text-[10px] tracking-widest text-[#c5a880] uppercase font-semibold">The Brief:</h4>
+                    <p className="text-[11px] text-[#f4ebd0]/70 leading-relaxed">Design a luxury honeymoon with safari, waterfalls and lakeside relaxation.</p>
                   </div>
                   <div>
                     <h4 className="text-[10px] tracking-widest text-[#c5a880] uppercase font-semibold">The Result:</h4>
-                    <p className="text-[11px] text-[#f4ebd0]/70 leading-relaxed">Flawless execution, global reach and dynamic content.</p>
+                    <p className="text-[11px] text-[#f4ebd0]/70 leading-relaxed">A seamless itinerary with handpicked lodges and private guided tours.</p>
                   </div>
                 </div>
               </div>
@@ -621,7 +621,7 @@ export default function Home() {
             <div className="relative aspect-video md:aspect-auto md:w-1/2 min-h-[220px] group overflow-hidden bg-black/60 border-t md:border-t-0 md:border-l border-[#c5a880]/10 flex flex-col justify-end">
               <Image
                 src="/conference_card.png"
-                alt="Global Summit 2024 Production"
+                alt="Sarah & James Honeymoon"
                 fill
                 className="object-cover gsap-reveal-image transition-transform duration-7000 ease-out group-hover:scale-105"
                 style={{ opacity: 0.15 }}
@@ -631,7 +631,7 @@ export default function Home() {
               {/* Play Button Overlay */}
               <div className="absolute inset-0 flex items-center justify-center z-20">
                 <button
-                  onClick={() => handlePlayVideo("Global Summit 2024 production")}
+                  onClick={() => handlePlayVideo("Sarah & James honeymoon journey")}
                   className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/30 text-white flex items-center justify-center hover:scale-110 hover:bg-[#c5a880]/90 hover:text-[#050507] hover:border-transparent transition-all duration-300 shadow-2xl cursor-pointer"
                 >
                   <Play className="w-5 h-5 fill-current translate-x-0.5" />
@@ -641,9 +641,9 @@ export default function Home() {
               {/* Floating Quote Overlaid */}
               <div className="relative z-20 p-4 bg-[#1b152b]/95 text-violet-100 m-3 rounded-xl border border-violet-500/25">
                 <p className="text-[11px] italic leading-relaxed font-semibold">
-                  "Professional, reliable and incredibly easy to work with."
+                  "Everything was planned perfectly. The best trip of our lives."
                 </p>
-                <p className="text-[8px] tracking-widest uppercase mt-1 font-bold text-violet-400">— Events Director</p>
+                <p className="text-[8px] tracking-widest uppercase mt-1 font-bold text-violet-400">— Sarah & James</p>
               </div>
             </div>
           </div>
@@ -667,8 +667,8 @@ export default function Home() {
 
         <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16 gsap-fade-up">
-            <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">Our Workflow</span>
-            <h2 className="text-3xl md:text-5xl font-light text-white font-serif mb-4">Our Process: A Smooth Journey To Your Story</h2>
+            <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">How It Works</span>
+            <h2 className="text-3xl md:text-5xl font-light text-white font-serif mb-4">Our Process: From Idea to Itinerary</h2>
           </div>
 
           {/* 4-column timeline */}
@@ -679,23 +679,23 @@ export default function Home() {
             {[
               {
                 step: "1",
-                title: "Discovery & Vision",
-                desc: "We get to know you, your story and what matters most."
+                title: "Build Your Trip",
+                desc: "Answer a few quick questions about your travel style, budget and dates."
               },
               {
                 step: "2",
-                title: "Planning Together",
-                desc: "We craft a custom plan and align every detail with your goals."
+                title: "Get Your Plan",
+                desc: "We craft a personalized itinerary with stays, activities and live pricing."
               },
               {
                 step: "3",
-                title: "Capturing the Experience",
-                desc: "Our expert team captures every moment with creativity and precision."
+                title: "Confirm & Book",
+                desc: "Review your plan, receive an exact quote and confirm your booking."
               },
               {
                 step: "4",
-                title: "Delivering Your Story",
-                desc: "You receive a cinematic masterpiece to relive for years to come."
+                title: "Travel & Explore",
+                desc: "Arrive to a seamless, expertly organized Zimbabwe adventure."
               }
             ].map((item, idx) => (
               <div key={idx} className="relative z-10 flex flex-col items-center text-center px-4 gsap-timeline-step">
@@ -727,8 +727,8 @@ export default function Home() {
 
         <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16 gsap-fade-up">
-            <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">Client Feedback</span>
-            <h2 className="text-3xl md:text-5xl font-light text-white font-serif mb-4">What Our Clients Say</h2>
+            <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block mb-3">Traveler Reviews</span>
+            <h2 className="text-3xl md:text-5xl font-light text-white font-serif mb-4">What Our Travelers Say</h2>
           </div>
 
           {/* 2 Testimonial Cards Side by Side */}
@@ -739,14 +739,14 @@ export default function Home() {
               <div className="relative w-16 h-16 rounded-full overflow-hidden shrink-0 border border-[#c5a880]/30 shadow-md">
                 <Image
                   src="/avatar1.png"
-                  alt="Tanya, Bride"
+                  alt="Tanya, Family Trip"
                   fill
                   className="object-cover"
                 />
               </div>
               <div className="flex-1 space-y-3">
                 <div className="space-y-1">
-                  <h4 className="text-lg font-medium text-white leading-tight">Wedding Client</h4>
+                  <h4 className="text-lg font-medium text-white leading-tight">Family Traveler</h4>
                   <div className="flex items-center text-[#c5a880]">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="w-3 h-3 fill-current" />
@@ -754,9 +754,9 @@ export default function Home() {
                   </div>
                 </div>
                 <p className="text-xs text-[#f4ebd0]/80 leading-relaxed font-light italic">
-                  "From the moment we spoke, they made us feel at ease. On the day, they were invisible but captured everything. We treasure our film forever."
+                  "From the first message, they made planning effortless. Every stay, tour and detail was sorted. We treasure the memories forever."
                 </p>
-                <p className="text-[10px] tracking-widest text-[#c5a880] uppercase font-medium">— Tanya, Bride</p>
+                <p className="text-[10px] tracking-widest text-[#c5a880] uppercase font-medium">— Tanya, Family Trip</p>
               </div>
             </div>
 
@@ -767,7 +767,7 @@ export default function Home() {
               </div>
               <div className="flex-1 space-y-3">
                 <div className="space-y-1">
-                  <h4 className="text-lg font-medium text-white leading-tight">International Corporate Client</h4>
+                  <h4 className="text-lg font-medium text-white leading-tight">Honeymoon Traveler</h4>
                   <div className="flex items-center text-[#c5a880]">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="w-3 h-3 fill-current" />
@@ -775,9 +775,9 @@ export default function Home() {
                   </div>
                 </div>
                 <p className="text-xs text-[#f4ebd0]/80 leading-relaxed font-light italic">
-                  "Communications were fast, clear and professional. The team delivered beyond expectations. Highly recommended for global events."
+                  "Communication was fast, clear and professional. The trip went beyond our expectations. Highly recommended for any traveler."
                 </p>
-                <p className="text-[10px] tracking-widest text-[#c5a880] uppercase font-medium">— Jason P., Events Manager</p>
+                <p className="text-[10px] tracking-widest text-[#c5a880] uppercase font-medium">— Jason P., Honeymoon Trip</p>
               </div>
             </div>
 
@@ -823,7 +823,7 @@ export default function Home() {
                   <div className="w-8 h-8 rounded-full bg-[#c5a880]/15 flex items-center justify-center shrink-0">
                     <Sun className="w-4 h-4 text-[#c5a880]" />
                   </div>
-                  <span className="text-[10px] tracking-wider uppercase text-white font-medium">Unique Light & Atmosphere</span>
+                  <span className="text-[10px] tracking-wider uppercase text-white font-medium">World-Class Safari & Wildlife</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-8 h-8 rounded-full bg-[#c5a880]/15 flex items-center justify-center shrink-0">
@@ -844,13 +844,13 @@ export default function Home() {
             <div className="flex flex-col lg:items-end justify-center">
               <div className="glass-panel p-8 rounded-2xl max-w-md border border-[#c5a880]/20 space-y-6 lg:text-left">
                 <p className="text-xs text-[#f4ebd0]/70 leading-relaxed font-light">
-                  From the roar of the falls to the golden sunsets, Victoria Falls provides the perfect backdrop for stories that last.
+                  From the roar of the falls to golden safari sunsets, Victoria Falls is the perfect start to an unforgettable Zimbabwe journey.
                 </p>
                 <a
                   href="#contact"
                   className="inline-flex items-center justify-center px-6 py-2.5 text-xs uppercase tracking-widest bg-transparent border border-[#c5a880] text-[#c5a880] hover:bg-[#c5a880] hover:text-[#050507] rounded-full transition-all duration-300 font-semibold"
                 >
-                  Discover the Art
+                  Explore Destinations
                 </a>
               </div>
             </div>
@@ -876,9 +876,9 @@ export default function Home() {
         <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16 space-y-4 gsap-fade-up">
             <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-semibold block">Get In Touch</span>
-            <h2 className="text-3xl md:text-5xl font-light text-white font-serif leading-tight">Ready to Create Something Unforgettable?</h2>
+            <h2 className="text-3xl md:text-5xl font-light text-white font-serif leading-tight">Ready to Plan Your Zimbabwe Adventure?</h2>
             <p className="text-sm text-[#f4ebd0]/70 font-light">
-              Let's bring your vision to life in one of the world's most extraordinary places.
+              Tell us your travel style and we'll build your perfect trip in minutes.
             </p>
           </div>
 
@@ -895,17 +895,17 @@ export default function Home() {
                 <div className="w-12 h-12 rounded-full bg-[#c5a880]/15 flex items-center justify-center">
                   <Heart className="w-5 h-5 text-[#c5a880]" />
                 </div>
-                <h3 className="text-2xl font-light text-white font-serif">Let's Create Your Wedding Story</h3>
+                <h3 className="text-2xl font-light text-white font-serif">Build My Personalized Trip</h3>
                 <p className="text-xs text-[#f4ebd0]/70 leading-relaxed font-light">
-                  Tell us your vision and we'll help craft an unforgettable experience.
+                  Answer a few quick questions and get a custom itinerary matched to you.
                 </p>
               </div>
               <div>
                 <button
-                  onClick={() => alert("Thank you! Wedding Inquiry Form Coming Soon.")}
+                  onClick={() => alert("Thank you! Trip Planner Coming Soon.")}
                   className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-2.5 text-[10px] uppercase tracking-widest bg-[#c5a880] text-[#050507] hover:bg-white transition-colors duration-300 rounded-full font-bold cursor-pointer"
                 >
-                  Start Planning Your Wedding
+                  Build My Trip
                 </button>
               </div>
             </div>
@@ -916,17 +916,17 @@ export default function Home() {
                 <div className="w-12 h-12 rounded-full bg-violet-500/10 flex items-center justify-center">
                   <Briefcase className="w-5 h-5 text-violet-400" />
                 </div>
-                <h3 className="text-2xl font-light text-white font-serif">Plan Your Next Production</h3>
+                <h3 className="text-2xl font-light text-white font-serif">Get an Exact Trip Quote</h3>
                 <p className="text-xs text-[#f4ebd0]/70 leading-relaxed font-light">
-                  Professional coverage and cinematic content tailored to your needs.
+                  Share your dates and group size for a detailed cost breakdown.
                 </p>
               </div>
               <div>
                 <button
-                  onClick={() => alert("Thank you! Event Inquiry Form Coming Soon.")}
+                  onClick={() => alert("Thank you! Quote Request Coming Soon.")}
                   className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-2.5 text-[10px] uppercase tracking-widest bg-violet-600 text-white hover:bg-violet-500 transition-colors duration-300 rounded-full font-bold cursor-pointer"
                 >
-                  Plan Your Event Production
+                  Get Exact Quote
                 </button>
               </div>
             </div>
@@ -949,7 +949,7 @@ export default function Home() {
                   />
                 </div>
                 <p className="text-xs text-[#f4ebd0]/60 leading-relaxed font-light">
-                  Crafting luxury wedding films and world-class event productions across the globe, set in the natural wonder of Victoria Falls.
+                  Helping travelers plan personalized, unforgettable journeys across Zimbabwe, from Victoria Falls to Hwange and Lake Kariba.
                 </p>
               </div>
 
@@ -957,10 +957,10 @@ export default function Home() {
               <div className="space-y-4">
                 <h4 className="text-xs uppercase tracking-widest text-[#c5a880] font-semibold">Experiences</h4>
                 <ul className="space-y-2 text-xs text-[#f4ebd0]/60 font-light">
-                  <li><a href="#experiences" className="hover:text-white transition-colors">Destination Weddings</a></li>
-                  <li><a href="#experiences" className="hover:text-white transition-colors">Luxury Elopements</a></li>
-                  <li><a href="#experiences" className="hover:text-white transition-colors">Corporate Summits</a></li>
-                  <li><a href="#experiences" className="hover:text-white transition-colors">Live Streaming Services</a></li>
+                  <li><a href="#experiences" className="hover:text-white transition-colors">Safari & Adventure</a></li>
+                  <li><a href="#experiences" className="hover:text-white transition-colors">Family Trips</a></li>
+                  <li><a href="#experiences" className="hover:text-white transition-colors">Honeymoons</a></li>
+                  <li><a href="#experiences" className="hover:text-white transition-colors">Luxury Getaways</a></li>
                 </ul>
               </div>
 
@@ -968,10 +968,10 @@ export default function Home() {
               <div className="space-y-4">
                 <h4 className="text-xs uppercase tracking-widest text-[#c5a880] font-semibold">Gallery</h4>
                 <ul className="space-y-2 text-xs text-[#f4ebd0]/60 font-light">
-                  <li><a href="#gallery" className="hover:text-white transition-colors">Wedding Highlights</a></li>
-                  <li><a href="#gallery" className="hover:text-white transition-colors">Corporate Keynotes</a></li>
-                  <li><a href="#gallery" className="hover:text-white transition-colors">Scenic Drones</a></li>
-                  <li><a href="#gallery" className="hover:text-white transition-colors">Client Work</a></li>
+                  <li><a href="#gallery" className="hover:text-white transition-colors">Victoria Falls</a></li>
+                  <li><a href="#gallery" className="hover:text-white transition-colors">Hwange National Park</a></li>
+                  <li><a href="#gallery" className="hover:text-white transition-colors">Lake Kariba</a></li>
+                  <li><a href="#gallery" className="hover:text-white transition-colors">Traveler Journeys</a></li>
                 </ul>
               </div>
 
@@ -990,7 +990,7 @@ export default function Home() {
 
             {/* Bottom Copyright bar */}
             <div className="pt-8 border-t border-[#c5a880]/10 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#f4ebd0]/40 gap-4">
-              <p>© {new Date().getFullYear()} MMS Cinematic Experiences. All rights reserved.</p>
+              <p>© {new Date().getFullYear()} MMS Travel. All rights reserved.</p>
               <div className="flex space-x-6">
                 <a href="#" className="hover:text-[#c5a880] transition-colors">Privacy Policy</a>
                 <a href="#" className="hover:text-[#c5a880] transition-colors">Terms of Service</a>
@@ -1022,7 +1022,7 @@ export default function Home() {
                   </div>
                   <h3 className="text-xl font-serif text-white uppercase tracking-wider">{activeVideo}</h3>
                   <p className="text-xs text-[#f4ebd0]/60 max-w-md mx-auto">
-                    Loading cinematic event sample... This modal serves as an interactive demonstration of media work. In a production site, this would embed a vimeo/youtube player.
+                    Loading traveler journey preview... This modal is an interactive demonstration. In a production site, this would embed a video of the trip.
                   </p>
                 </div>
               </div>
