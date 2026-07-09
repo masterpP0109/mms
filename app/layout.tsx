@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "MMS | Cinematic Experiences Crafted in Victoria Falls",
-  description: "Premium destination weddings, luxury elopements, and corporate event production in Victoria Falls. We craft unforgettable cinematic memories.",
-  keywords: ["Victoria Falls weddings", "corporate event production Africa", "luxury elopements Zimbabwe", "MMS cinematic experiences", "travel events Victoria Falls"],
+  title: "MMS | Cinematic Wedding, Event & Brand Productions",
+  description: "MMS creates premium cinematic wedding films, event productions and branded content that turn visitors into leads and sales. We help clients convert attention into bookings with polished creative experiences.",
+  keywords: ["luxury wedding films", "corporate event production", "brand storytelling", "lead generation video", "MMS cinematic experiences"],
 };
 
 export default function RootLayout({

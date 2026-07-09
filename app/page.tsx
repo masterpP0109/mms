@@ -37,7 +37,7 @@ export default function Home() {
   // Auto-play Hero carousel every 6 seconds
   useEffect(() => {
     const timer = setInterval(() => {
-      setCurrentSlide((prev) => (prev === 0 ? 1 : 0));
+      setCurrentSlide((prev) => (prev === 2 ? 0 : prev + 1));
     }, 6000);
     return () => clearInterval(timer);
   }, []);
@@ -147,18 +147,26 @@ export default function Home() {
     {
       image: "/hero_wedding.png",
       tag: "Weddings & Elopements",
-      title: "Emotional. Intimate. Unforgettable.",
-      desc: "Breathtaking destination wedding films and customized coordination packages set inside the natural majesty of Victoria Falls.",
-      btnText: "Plan Our Wedding",
+      title: "Your Love Story, Beautifully Told.",
+      desc: "We capture every glance, every laugh, every tear that makes your day yours — a cinematic love story you'll treasure forever.",
+      btnText: "Begin Your Story",
       link: "#weddings-experience"
     },
     {
       image: "/hero_conference.png",
       tag: "Corporate & Event Productions",
-      title: "Professional. Impactful. Purpose-driven.",
-      desc: "Full-scale AV setup, multi-cam broadcast, and premium event filming for global conferences and keynotes.",
-      btnText: "Plan Event Productions",
+      title: "Events That Spark Genuine Connection.",
+      desc: "From brand launches to conferences, we craft productions that make audiences laugh, feel inspired, and remember your story.",
+      btnText: "Start Your Epic Event Journey",
       link: "#corporate-experience"
+    },
+    {
+      image: "/DSC_7504.jpg",
+      tag: "Brand Storytelling",
+      title: "Your Brand Story, Authentically Told.",
+      desc: "We create films and visual content that help your brand connect with audiences, build trust, and inspire action.",
+      btnText: "Capture Your Brand",
+      link: "#builder"
     }
   ];
 
@@ -247,7 +255,7 @@ export default function Home() {
         </nav>
 
         {/* Hero Carousel Section - offset for fixed navbar */}
-        <div className="relative h-[80vh] min-h-[580px] w-full overflow-hidden bg-black flex items-center justify-center z-10 pt-[74px]">
+        <div className="relative h-[80vh] min-h-[580px] w-full overflow-hidden bg-black flex items-center justify-center z-10 pt-16 md:pt-20">
           <AnimatePresence mode="wait">
             <motion.div
               key={currentSlide}
@@ -262,34 +270,35 @@ export default function Home() {
                 src={slides[currentSlide].image}
                 alt={slides[currentSlide].tag}
                 fill
-                className="object-cover scale-105 animate-[zoom_20s_infinite_alternate]"
-                style={{ opacity: 0.45 }}
+                className="object-cover scale-105 animate-[zoom_20s_infinite_alternate] bright-image"
+                style={{ opacity: 0.55 }}
                 priority
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#050507] via-transparent to-[#050507]/60" />
             </motion.div>
           </AnimatePresence>
 
-          {/* Slide Text Content Overlay */}
-          <div className="relative z-20 max-w-4xl mx-auto px-4 text-center">
+          {/* Slide Text Content - Left Aligned with Shade */}
+          <div className="relative z-20 w-full h-full flex items-center pl-6 md:pl-12 pr-6 md:pr-1/2">
+            <div className="absolute inset-y-0 right-0 w-1/2 bg-gradient-to-l from-[#050507] via-[#050507]/80 to-transparent z-0 hidden md:block" />
             <AnimatePresence mode="wait">
               <motion.div
                 key={currentSlide}
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -30 }}
+                initial={{ opacity: 0, x: -40 }}
+                animate={{ opacity: 1, x: 0 }}
+                exit={{ opacity: 0, x: 40 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
-                className="space-y-6"
+                className="space-y-6 max-w-2xl relative z-10"
               >
                 <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-bold block">
                   {slides[currentSlide].tag}
                 </span>
 
-                <h1 className="text-4xl sm:text-5xl md:text-7xl font-light text-white leading-tight font-serif">
+                <h1 className="text-4xl sm:text-5xl md:text-6xl font-light text-white leading-tight font-serif">
                   {slides[currentSlide].title}
                 </h1>
 
-                <p className="text-xs sm:text-sm md:text-base text-[#f4ebd0]/80 tracking-wide font-light max-w-xl mx-auto leading-relaxed">
+                <p className="text-xs sm:text-sm md:text-base text-[#f4ebd0]/80 tracking-wide font-light leading-relaxed max-w-lg">
                   {slides[currentSlide].desc}
                 </p>
 
@@ -308,13 +317,13 @@ export default function Home() {
 
           {/* Slider Controls */}
           <button
-            onClick={() => setCurrentSlide((prev) => (prev === 0 ? 1 : 0))}
+            onClick={() => setCurrentSlide((prev) => (prev === 2 ? 0 : prev + 1))}
             className="absolute left-6 top-1/2 -translate-y-1/2 z-30 p-2.5 rounded-full border border-[#c5a880]/30 text-white hover:bg-[#c5a880] hover:text-[#050507] hover:border-transparent transition-all duration-300 cursor-pointer hidden sm:block"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
           <button
-            onClick={() => setCurrentSlide((prev) => (prev === 0 ? 1 : 0))}
+            onClick={() => setCurrentSlide((prev) => (prev === 2 ? 0 : prev + 1))}
             className="absolute right-6 top-1/2 -translate-y-1/2 z-30 p-2.5 rounded-full border border-[#c5a880]/30 text-white hover:bg-[#c5a880] hover:text-[#050507] hover:border-transparent transition-all duration-300 cursor-pointer hidden sm:block"
           >
             <ChevronRight className="w-5 h-5" />
@@ -411,8 +420,8 @@ export default function Home() {
                   src={service.image}
                   alt={service.alt}
                   fill
-                  className="object-cover gsap-reveal-image transition-transform duration-7000 ease-out group-hover:scale-105"
-                  style={{ opacity: 0.5 }}
+                  className="object-cover gsap-reveal-image bright-image transition-transform duration-7000 ease-out group-hover:scale-105"
+                  style={{ opacity: 0.75 }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#050507] via-[#050507]/40 to-transparent z-10" />
               </div>
