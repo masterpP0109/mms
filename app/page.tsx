@@ -289,7 +289,7 @@ export default function Home() {
                 transition={{ duration: 0.8, delay: 0.2 }}
                 className="space-y-6 max-w-2xl relative z-10"
               >
-                <div className="absolute inset-y-0 -right-32 w-64 bg-gradient-to-r from-transparent via-[#050507]/60 to-[#050507] z-0 pointer-events-none hidden md:block" />
+                {/* shade removed per request */}
                 <span className="text-[10px] tracking-[0.4em] text-[#c5a880] uppercase font-bold block">
                   {slides[currentSlide].tag}
                 </span>
