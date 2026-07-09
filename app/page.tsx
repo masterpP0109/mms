@@ -163,9 +163,9 @@ export default function Home() {
     {
       image: "/DSC_7504.jpg",
       tag: "Brand Storytelling",
-      title: "Your Brand Story, Authentically Told.",
-      desc: "We create films and visual content that help your brand connect with audiences, build trust, and inspire action.",
-      btnText: "Capture Your Brand",
+      title: "Stories Around the Table.",
+      desc: "From candlelit dinners to bustling tables, we film the quiet conversations and joyful clinks that make your brand feel human — cinematic content that tastes like home and looks like art.",
+      btnText: "Capture the Quiet Moments",
       link: "#builder"
     }
   ];
@@ -360,11 +360,7 @@ export default function Home() {
           {/* Icon Row */}
           <div className="grid grid-cols-2 md:grid-cols-5 gap-6 md:gap-4 text-center items-stretch divide-y md:divide-y-0 md:divide-x divide-[#c5a880]/15 gsap-fade-up">
             {/* Item 1 */}
-            <div className="flex flex-col items-center justify-center p-3 md:p-0">
-              <Globe className="w-5 h-5 text-[#c5a880] mb-3 animate-pulse" />
-              <p className="text-[9px] tracking-[0.15em] text-[#c5a880] uppercase font-semibold mb-1">Execution</p>
-              <p className="text-xs text-white font-medium">in 12+ Countries</p>
-            </div>
+           
             {/* Item 2 */}
             <div className="flex flex-col items-center justify-center p-3 pt-6 md:p-0">
               <MessageSquare className="w-5 h-5 text-[#c5a880] mb-3" />
